@@ -1,5 +1,4 @@
-from werkzeug.middleware.dispatcher
-import DispatcherMiddleware
+from werkzeug.middleware.dipatcher import DispatcherMiddleware
 from werkzeug.wrappers import Response
 
 from proxy import app as proxy_app
